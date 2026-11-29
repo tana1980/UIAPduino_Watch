@@ -44,3 +44,11 @@
   resource_ids:
     - protopedia-soft-cream-fan-uiapduino
     - gangi-man-dodecahedron-keyboard-uiapduino
+
+- date: 2026-11-29
+  kind: weekly
+  intro_ja: WS2812B照明の制作記録、CH340Eを使うシリアル接続手順、CoderDojoへの実機寄贈事例から、制作・開発・教育コミュニティの3件を選びました。
+  resource_ids:
+    - note-uiapduino-ws2812b-lighting
+    - note-uiapduino-serial-ch340e
+    - coderdojo-uiapduino-donation
