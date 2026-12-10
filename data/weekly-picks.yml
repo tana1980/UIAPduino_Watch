@@ -52,3 +52,10 @@
     - note-uiapduino-ws2812b-lighting
     - note-uiapduino-serial-ch340e
     - coderdojo-uiapduino-donation
+
+- date: 2026-12-06
+  kind: weekly
+  intro_ja: 液晶をつなぐときの信号電圧とピン選び、Cで開発を始めるためのMakefileテンプレート。配線とソフトウェアの異なる入口を紹介します。
+  resource_ids:
+    - kuktonian-uiapduino-wom12864j5
+    - stonedev-app-uiapduino-pro-micro-template
