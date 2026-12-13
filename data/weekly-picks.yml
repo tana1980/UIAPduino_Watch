@@ -59,3 +59,8 @@
   resource_ids:
     - kuktonian-uiapduino-wom12864j5
     - stonedev-app-uiapduino-pro-micro-template
+- date: 2026-12-13
+  kind: weekly
+  intro_ja: AIエージェントの状態をオンボードLEDへ伝える実装例を紹介します。USB HIDとOpenCode連携の構成を、コードとセットアップ手順から追えます。
+  resource_ids:
+    - yoshida-taisei-uia-agent-led

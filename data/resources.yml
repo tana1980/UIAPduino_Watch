@@ -2028,3 +2028,56 @@
     checked_url: https://note.com/kuktonian/n/n16957ff9c0de
     note: 元記事の定格電圧、最終配線、表示の動作報告を確認。配線の妥当性・実機動作は追試せず、手順の保証はしない。SHA-256は取得した元HTML。
     content_sha256: 9e0348528b9fe53013a72484ced4eb95828785739b683d6b463ed230c2532fff
+- id: yoshida-taisei-uia-agent-led
+  title: UIAPduinoでAIエージェントの状態をLED表示
+  url: https://github.com/Yoshida-Taisei/uia-agent-led
+  source: GitHub
+  author: Yoshida-Taisei
+  region: Global
+  language: ja
+  categories:
+    - GitHub
+    - Project
+    - Tool
+  products:
+    - UIAPduino Pro Micro CH32V003 V1.4
+  published_at: 2026-12-12
+  discovered_at: 2026-12-13
+  last_checked_at: 2026-12-13
+  summary_ja: OpenCode V2のイベントをUSB HID経由で基板へ送り、作業中・完了・承認待ち・エラーなどをオンボードLEDで知らせる例。ファームウェア、ホスト側CLI、プラグインの構成と導入手順を公開しています。
+  tags:
+    - AI agent
+    - USB HID
+    - OpenCode
+    - LED
+  official: false
+  status: active
+  verification:
+    checked_url: https://github.com/Yoshida-Taisei/uia-agent-led
+    note: 公開READMEとファームウェアを確認。READMEに記載された仕様・手順を実機で追試していません。
+- id: note-protobench-uiapduino-akizuki-oled
+  title: UIAPduinoと秋月OLEDの4線接続メモ
+  url: https://note.com/proto_bench/n/n52df630ae4ea
+  source: note
+  author: ProtoBench
+  region: Japan
+  language: ja
+  categories:
+    - Article
+    - Tutorial
+    - Hardware
+  products:
+    - UIAPduino Pro Micro CH32V003
+  published_at: 2026-12-06
+  discovered_at: 2026-12-13
+  last_checked_at: 2026-12-13
+  summary_ja: 128×64 I2C OLEDの4線接続例。記事はVCCを3.3Vへ接続する一方、UIAPduino側のシステム電圧とI2C信号レベルの適合性は未確認です。使用前に基板設定と信号条件を確認してください。
+  tags:
+    - I2C
+    - OLED
+    - wiring
+  official: false
+  status: active
+  verification:
+    checked_url: https://note.com/proto_bench/n/n52df630ae4ea
+    note: note本文、UIAP公式のV1.4電圧説明、秋月電子の該当OLED製品仕様を確認。記事の配線・実機動作は追試しておらず、I2C信号適合性を確認できていないため推薦を保留。
