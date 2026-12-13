@@ -170,3 +170,6 @@
 - resource_id: jh4vaj-ufss01
   added_at: 2026-10-13
   reason_ja: 部品・回路・組み立てを公開した実験ボード。今週の推薦は開発手順・作品・入門教材を優先し、ハードウェア候補として残す。
+- resource_id: note-protobench-uiapduino-akizuki-oled
+  added_at: 2026-12-13
+  reason_ja: 初心者向けの配線例として有用だが、記事の3.3V接続とV1.4のシステム電圧に伴うI2C信号適合性を確認できていない。条件確認後に推薦を再検討する。
