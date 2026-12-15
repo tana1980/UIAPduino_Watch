@@ -12,6 +12,11 @@
 
 # Changelog
 
+## Weekly update — 2026-12-15
+
+- PlatformIO（`platform-ch32v`）向けUIAPduino HID Arduinoコア、Chromebook対応のWebHIDプログラム集、UIAPduino採用の教育用コントローラーキット紹介記事の3件を本文確認のうえ正本と候補一覧に追加。
+- 未マージPR #21（2026-12-13分）との重複および同週の推薦重複を避けるため、Weekly Picksは変更せず次期比較用の候補として整理。
+
 ## Weekly update — 2026-12-06
 
 - SPIグラフィック液晶を試した制作記録を追加し、電圧とピン選びのつまずきを紹介。
