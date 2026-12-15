@@ -158,3 +158,28 @@ Googleで上記の英語クエリ、国内サービス指定、製品名検索�
 - 保存済み候補のch32fun + Makefile開発テンプレートは、元READMEのセットアップとビルド、CLion利用例を再確認。既掲載のPlatformIO記事とは環境が異なる。候補から推薦に移動し、同じリソースを増やさない。
 - 12月6日の秋月OLED配線記事は電源と信号レベルを含む適合確認が残るため見送り。CoderDojo伊佐の報告はUIAPduino活用が準備段階のため実施事例として扱わない。動画、SNS、販売先の在庫は網羅確認していない。
 - 追加1件・既存候補からの採用1件。更新後は80リソース、57候補、週次履歴9版。
+
+## 週次調査記録 — 2026-12-15（AGY移管試験・候補追加）
+
+- 最新の公開 `origin/main`（`8e0fab4`）、`README.md`、`CHANGELOG.md`、データ3種（80リソース・57候補・週次履歴9版）、`docs/discovery-backlog.yml`、および未マージPR全5件（#21, #18, #17, #13, #11）の差分を確認した。`AGENTS.md` は存在しない。
+- 未マージPR #21（`weekly/uiapduino-2026-12-13`）が12月13日分のWeekly Picks（`yoshida-taisei-uia-agent-led`）と秋月OLED配線候補（`note-protobench-uiapduino-akizuki-oled`）を提案中のため、12月13日分の再作成および同週の推薦重複を避け、`data/weekly-picks.yml` は変更せずに競合しない新情報3件のみを正本と候補一覧に追加した。
+- UIAP公式のシリーズ一覧（`https://www.uiap.jp/uiapduino/`）、イベント一覧（`https://www.uiap.jp/event`）、CH32V003 V1.4公式資料（`https://www.uiap.jp/uiapduino/pro-micro/ch32v003/v1dot4`）、および `YuukiUmeta-UIAP` のGitHubリポジトリ一覧を確認。シリーズ構成（CH32V003 V1.4 GA、CH32V006 V1.1 Beta、Tiny CH32 Pad Lite V0.1 Alpha、CH32V002/8Mduino/IchigoJanaiは準備中）とイベントページ（最終更新 2026/09/02）に新たな製品・予定変更は確認できなかった。
+- 検索範囲：GitHubリポジトリ検索（`UIAPduino` 更新順）、日本語・英語Web検索（`"UIAPduino" 2026年12月`、`"UIAPduino" after:2026-11-25`、`"UIAPduino" after:2026-12-10`、Qiita/Zenn/note/elchika/ProtoPedia/Hatena/Speaker Deck/Connpass指定、CH32V006・Tiny CH32 Pad・PlatformIO・TUTTI INDUSTRIES関連）。検索結果は発見用のみとし、採用判断は公開一次情報の本文・README照合で行った。
+- 追加登録した3件（いずれも `published_at` はGitHubリポジトリについてREADME方針どおり `null`、記事は記載公開日を採用。価格・在庫・個人連絡先は未収録）：
+  - `community-pio-ch32v-arduino-core-uiap-hid`（`https://github.com/Community-PIO-CH32V/arduino-core-uiap-hid`）：2026年12月5〜6日に追加・更新されたPlatformIO（`platform-ch32v`）向けUIAPduino HID Arduinoコア（MITライセンス）。`README.md`・`PLATFORMIO.md`（SHA-256 `199a178caa7ffd7e7aef076e806b3a51ced85ec4bb306f83e38ca239f20710d3`）・`platform-ch32v` の `examples/webhid-arduino-uiapduino/platformio.ini` を本文確認。既掲載の3〜4月PlatformIO手動回避記事やArduino IDE向けボードマネージャとは用途・構成が異なる。
+  - `tarosay-uiapduino-programs`（`https://github.com/tarosay/uiapduino-programs`）：2026年11月30日作成・12月3日更新（MITライセンス）。Arduino IDE不要でChromebook等のChrome/EdgeからWebHIDでビルド済み `.bin` を書き込むプログラム集およびパスワード保護配布ツール。`README.md`・`docs/index.html`・`docs/programs/index.json`（HID Graph系プログラム収録）を確認。既掲載の `tarosay-uiap-hid-web`（ブラウザ開発環境）や `tarosay-urb-gallery`（URB作品ギャラリー）とは役割が異なる。
+  - `fabscene-tutti-controller-mark1`（`https://fabscene.com/new/news/tutti-industries-tutchi-controller-kit-mark1-soldering-pc-game-controller/`）：2026年11月5日公開。UIAPduino Pro Micro CH32V003 V1.4を採用した5段階学習型の電子工作コントローラーキット「ツッチーコントローラーキットMARKⅠ」のニュース記事。記事本文と製品公式ページ（`https://tutti-controller.pages.dev/`）を照合し、価格や初回限定数は保存していない。
+- 見送り・保留とした主な候補：
+  - `https://qiita.com/taiyyytai/items/4f04dfc3df3f892c3249`（2026-12-12）：未マージPR #21で提案中の `Yoshida-Taisei/uia-agent-led` と同一作品のQiita解説記事のため、PR #21との重複回避で見送り。
+  - `https://github.com/ProtoBenchJP/uiapduino-oled-sketches`（2026-12-14作成）：未マージPR #21の保留候補 `note-protobench-uiapduino-akizuki-oled` と同一作者・同一配線（3.3V電源・PC1/PC2）で、I2C信号レベル適合性の未確認点およびライセンス未記載のため見送り。
+  - `https://github.com/otitbridge/retro-gamepad-ch32v003-uiapduino`（v2.4.0まで拡張・2026-12-13更新）：既掲載 `protopedia-snes-controller-uiapduino` のリンク先 `otitbridge/snes-controller-uiapduino` が本リポジトリへリダイレクト（改名・機能拡張）されることを確認。同一作品の別ページ重複を避けるため新規登録を見送り（大幅な拡張として記録）。
+  - `https://github.com/thomasleftwite/UIAPduinoScratch`（2026-12-13作成・12-15更新）：READMEに「起動コードとビルド済みVMは本リポジトリに含まれない」「従来の `make flash` 手順による再現は未確認」と明記され、ライセンス未記載のため見送り。
+  - `https://github.com/vestige/nasunozaki_uiap`（2026-12-06更新）：ブラウザ開発環境の試作段階であり、ライセンス未記載・独自erase経路の停止履歴記載があるため今回は見送り。
+  - `https://github.com/open-ep/arduino-user-space-examples`（2026-11-29更新）：未マージPR #11のOpen-EP電子ペーパー事例と主題が重なるため、PR整理前の重複回避で見送り。
+  - `https://btoshop.jp/products/jm00008`（2026-12-05）：未マージPR #11のCP2102N USBシリアル変換モジュールと同一製品の別販売先のため見送り。
+  - `https://qiita.com/pokibon/items/5972da0a946c7ec7ffd1`（2026-12-10）：ESP32（CYD）向けの実装でありUIAPduinoは過去ベース言及のみのため除外。
+  - `https://note.com/papico_2020/n/nd32bade0f3a7`（2026-12-13）：スーパーファミコン修理記事中でUIAPduino利用を構想言及したのみで未実装のため除外。
+  - `https://note.com/kuktonian/n/n8828212cb638`（2026-12-03）：イベント参加エッセイであり技術手順・作品資料ではないため除外。
+  - `https://docs.zephyrproject.org/latest/boards/uiap/uiapduino_pro_micro_ch32v003/doc/index.html`（2026-12-05）：既掲載のnRF Connect SDK版Zephyrボード資料と同一内容の上流ミラーのため重複回避で除外。
+- 未確認範囲：実機でのビルド・書き込み・回路動作確認、YouTube動画の再生、XなどSNSの全投稿、全ショップの在庫・価格、一般検索エンジン全体の網羅性は未確認。
+- 更新後は83リソース、60候補、週次履歴9版。

@@ -2028,3 +2028,88 @@
     checked_url: https://note.com/kuktonian/n/n16957ff9c0de
     note: 元記事の定格電圧、最終配線、表示の動作報告を確認。配線の妥当性・実機動作は追試せず、手順の保証はしない。SHA-256は取得した元HTML。
     content_sha256: 9e0348528b9fe53013a72484ced4eb95828785739b683d6b463ed230c2532fff
+- id: community-pio-ch32v-arduino-core-uiap-hid
+  title: PlatformIO向けUIAPduino HID Arduinoコア（platform-ch32v対応）
+  url: https://github.com/Community-PIO-CH32V/arduino-core-uiap-hid
+  source: GitHub
+  author: Community-PIO-CH32V
+  region: Global
+  language: ja
+  categories:
+    - GitHub
+    - Library
+    - Tool
+    - Documentation
+  products:
+    - UIAPduino Pro Micro CH32V003
+  published_at: null
+  discovered_at: 2026-12-15
+  last_checked_at: 2026-12-15
+  summary_ja: tarosay氏のUIAPduino HID ArduinoコアをPlatformIO（platform-ch32v）から使うための対応パッケージ。board_build.core = uiap_hidでWebHIDやUSBキーボード／マウス設定を切り替えられ、英語のPLATFORMIO.mdでminichlink書き込みや改変ブートローダー併用時の手順を確認できます。
+  tags:
+    - PlatformIO
+    - USB HID
+    - WebHID
+    - CH32V003
+  official: false
+  status: active
+  verification:
+    checked_url: https://github.com/Community-PIO-CH32V/arduino-core-uiap-hid
+    note: 2026-12-15に公開README.md・PLATFORMIO.md・コミット履歴、およびplatform-ch32vのexamples/webhid-arduino-uiapduinoを確認。実機でのビルド・書き込み追試は行っていません。SHA-256は取得したREADME.md。
+    content_sha256: 91ff2c5dc63ee7140d8f6b997978fe7c3d5baf6f4f296dcb15bf72069a439514
+- id: tarosay-uiapduino-programs
+  title: UIAPduino プログラム集（ブラウザWebHID書き込み・Chromebook対応）
+  url: https://github.com/tarosay/uiapduino-programs
+  source: GitHub
+  author: tarosay
+  region: Japan
+  language: ja
+  categories:
+    - GitHub
+    - Education
+    - Tool
+  products:
+    - UIAPduino Pro Micro CH32V003
+  published_at: null
+  discovered_at: 2026-12-15
+  last_checked_at: 2026-12-15
+  summary_ja: Arduino IDEの導入やコンパイルなしで、ビルド済み.binをChromeやEdgeからWebHIDでUIAPduinoへ書き込めるプログラム集。学校端末のChromebookからの利用を想定し、理科実験向けのHID Graph系プログラムやパスワード保護配布ツール（PBKDF2・AES-256-GCM）も備えます。
+  tags:
+    - WebHID
+    - Chromebook
+    - 教育
+    - Tool
+  official: false
+  status: active
+  verification:
+    checked_url: https://github.com/tarosay/uiapduino-programs
+    note: 2026-12-15に公開README.md・docs/index.html・docs/programs/index.jsonを確認。MITライセンス表示とHID Graph系バイナリ構成を確認。実機での書き込み追試は行っていません。SHA-256は取得したREADME.md。
+    content_sha256: d1dd98a42ae6c2f1ec01bb0ac36b31618a743907321378990b3ccda63515ffaa
+- id: fabscene-tutti-controller-mark1
+  title: はんだ付けから5段階で学んでPCゲーム用コントローラーを作る電子工作キット（UIAPduino採用）
+  url: https://fabscene.com/new/news/tutti-industries-tutchi-controller-kit-mark1-soldering-pc-game-controller/
+  source: FabScene
+  author: FabScene編集部
+  region: Japan
+  language: ja
+  categories:
+    - Article
+    - News
+    - Education
+    - Hardware
+  products:
+    - UIAPduino Pro Micro CH32V003
+  published_at: 2026-11-05
+  discovered_at: 2026-12-15
+  last_checked_at: 2026-12-15
+  summary_ja: UIAPduino Pro Micro CH32V003 V1.4を採用したTUTTI INDUSTRIESの電子工作キット「ツッチーコントローラーキットMARKⅠ」を紹介するニュース記事。はんだ付け練習からオームの法則、トランジスタ、ジョイスティック、折り紙構造の3Dプリントケースまで5段階で学ぶ教育向け構成を解説しています。
+  tags:
+    - News
+    - 教育
+    - 電子工作
+    - コントローラー
+  official: false
+  status: active
+  verification:
+    checked_url: https://fabscene.com/new/news/tutti-industries-tutchi-controller-kit-mark1-soldering-pc-game-controller/
+    note: 2026-12-15に公開記事本文と製品公式ページを確認。UIAPduino Pro Micro CH32V003 V1.4の採用、5段階の学習構成、対象年齢や必要工具の記述を確認。価格・限定数量は収録していません。

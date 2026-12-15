@@ -170,3 +170,12 @@
 - resource_id: jh4vaj-ufss01
   added_at: 2026-10-13
   reason_ja: 部品・回路・組み立てを公開した実験ボード。今週の推薦は開発手順・作品・入門教材を優先し、ハードウェア候補として残す。
+- resource_id: community-pio-ch32v-arduino-core-uiap-hid
+  added_at: 2026-12-15
+  reason_ja: PlatformIO（platform-ch32v）からUIAPduino HID Arduinoコアを使う新しい公式連携パッケージ。未マージPR #21（12/13分）との同週推薦重複を避け、次期Weekly Picksで比較する候補として登録。
+- resource_id: tarosay-uiapduino-programs
+  added_at: 2026-12-15
+  reason_ja: Chromebookを含むブラウザからArduino IDE不要でWebHID書き込みできる実用ツール・プログラム集。教育現場向けの新規候補として次期Weekly Picksで比較する。
+- resource_id: fabscene-tutti-controller-mark1
+  added_at: 2026-12-15
+  reason_ja: UIAPduino Pro Micro CH32V003 V1.4を採用した5段階学習型コントローラーキットのニュース記事。教育・ハードウェア応用事例として次期Weekly Picksで比較する。
