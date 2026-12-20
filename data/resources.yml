@@ -2113,3 +2113,83 @@
   verification:
     checked_url: https://fabscene.com/new/news/tutti-industries-tutchi-controller-kit-mark1-soldering-pc-game-controller/
     note: 2026-12-15に公開記事本文と製品公式ページを確認。UIAPduino Pro Micro CH32V003 V1.4の採用、5段階の学習構成、対象年齢や必要工具の記述を確認。価格・限定数量は収録していません。
+- id: kenic-uiapduino-smart-lcdc
+  title: UIAPduinoとSmart LCDCの接続例｜タッチパネル付き液晶によるLED制御
+  url: https://www.kenic.co.jp/uiapduino-smart-lcdc/
+  source: ケニックシステム
+  author: 太田統矢（有限会社ケニックシステム）
+  region: Japan
+  language: ja
+  categories:
+    - Article
+    - Project
+    - Hardware
+  products:
+    - UIAPduino Pro Micro CH32V003
+  published_at: 2026-12-16
+  discovered_at: 2026-12-20
+  last_checked_at: 2026-12-20
+  summary_ja: UIAPduino Pro Micro CH32V003 V1.4とタッチパネル付きLCDコントローラIC（Smart LCDC STK430C-02）をUART接続し、RGB LEDを調色制御する技術記事。Serial.available()が-1を返す場合の受信判定やRTS制御、線形補間テーブル、ソフトウェアPWMによるフラッシュ使用量削減と回路図・BOM資料を公開しています。
+  tags:
+    - UART
+    - LCD
+    - PWM
+    - LED
+  official: false
+  status: active
+  verification:
+    checked_url: https://www.kenic.co.jp/uiapduino-smart-lcdc/
+    note: 2026-12-20に公開記事本文を確認。UIAPduino Pro Micro CH32V003 V1.4、Pro Micro CH32V003 ver.1.0.42でのSerial.available()挙動、RTS制御、線形補間、ソフトウェアPWM、回路図・BOMリンクを確認。実機での追試は行っていません。
+- id: jg1eic-uiapduino-neko-keyer
+  title: UIAPduino ネコ型CWキーヤー（WebHID＋サーボ制御）
+  url: https://github.com/jg1eic/uiapduino-neko-keyer
+  source: GitHub
+  author: jg1eic
+  region: Japan
+  language: ja
+  categories:
+    - GitHub
+    - Project
+    - Hardware
+  products:
+    - UIAPduino Pro Micro CH32V003
+  published_at: null
+  discovered_at: 2026-12-20
+  last_checked_at: 2026-12-20
+  summary_ja: ChromeやEdgeのブラウザからWebHIDで入力した文字を、2つのサーボでパドル操作してモールス信号で打つネコ型CWキーヤー。配線・スケッチ・単体動作向けのFlash保存機能と操作用Webページを公開しており、WebHIDと物理機構の楽しい作例として参考になります。
+  tags:
+    - WebHID
+    - サーボ
+    - モールス
+    - CW
+  official: false
+  status: active
+  verification:
+    checked_url: https://github.com/jg1eic/uiapduino-neko-keyer
+    note: 2026-12-20に公開README.md・NekoKeyer/NekoKeyer.ino・index.html・MIT LICENSE（FLASH_EEPはJA1AOQ氏許諾で同梱）を確認。実機での書き込み・サーボ動作確認は行っていません。SHA-256は取得したREADME.md。
+    content_sha256: 843fc46143be3d525682e855d5178f3436d51da3bffa2b565aea37173ba779bc
+- id: protopedia-neopixel-text-display
+  title: uiapduino x neopixel 1000円以内でつくる文字表示装置
+  url: https://protopedia.net/prototype/8233
+  source: ProtoPedia
+  author: myms-tech
+  region: Japan
+  language: ja
+  categories:
+    - Project
+    - Hardware
+  products:
+    - UIAPduino Pro Micro CH32V003
+  published_at: 2026-02-28
+  discovered_at: 2026-12-20
+  last_checked_at: 2026-12-20
+  summary_ja: UIAPduinoと8×8マトリクス型NeoPixel、3Dプリント外装を組み合わせたスクロール文字表示装置の制作記録。配線表とGitHub上のArduinoスケッチ（8×8ドットフォント付き）がCC BY 4+で公開されており、少ない部品で表示装置を作りたい初心者向けです。
+  tags:
+    - NeoPixel
+    - LED
+    - 3Dプリント
+  official: false
+  status: active
+  verification:
+    checked_url: https://protopedia.net/prototype/8233
+    note: 2026-12-20にProtoPedia公開ページ本文とリンク先GitHubスケッチ（shimodash/Myms-tech）を確認。CC BY 4+表示、配線表、公開日を確認。部品価格は保存せず、実機動作は未確認。

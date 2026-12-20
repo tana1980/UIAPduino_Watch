@@ -12,6 +12,12 @@
 
 # Changelog
 
+## Weekly update — 2026-12-20
+
+- ケニックシステムによるUIAPduinoとSmart LCDC（タッチパネル液晶）のUART接続・省メモリ工夫記事、WebHID＋サーボ制御のネコ型CWキーヤー、8×8 NeoPixel文字表示装置の3件を本文確認のうえ正本に追加。
+- Weekly Picks（2026-12-20）にSmart LCDC連携技術記事と、12/15追加の保存済み候補からPlatformIO向けHID Arduinoコア、Chromebook対応WebHIDプログラム集の3件を選定し、採用した2件を候補一覧から除外。
+- 未マージPR（#21, #18, #11）との重複回避および未採用2件の候補保存、調査対象の見送り理由を調査記録へ反映。
+
 ## Weekly update — 2026-12-15
 
 - PlatformIO（`platform-ch32v`）向けUIAPduino HID Arduinoコア、Chromebook対応のWebHIDプログラム集、UIAPduino採用の教育用コントローラーキット紹介記事の3件を本文確認のうえ正本と候補一覧に追加。

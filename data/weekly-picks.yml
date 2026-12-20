@@ -59,3 +59,10 @@
   resource_ids:
     - kuktonian-uiapduino-wom12864j5
     - stonedev-app-uiapduino-pro-micro-template
+- date: 2026-12-20
+  kind: weekly
+  intro_ja: タッチパネル付きLCDのUART制御と省メモリ工夫、PlatformIO向けHID Arduinoコア、Chromebook対応のWebHID書き込み集から、ハード実践・開発基盤・教育活用の3件を選びました。
+  resource_ids:
+    - kenic-uiapduino-smart-lcdc
+    - community-pio-ch32v-arduino-core-uiap-hid
+    - tarosay-uiapduino-programs

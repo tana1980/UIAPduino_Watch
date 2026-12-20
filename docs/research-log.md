@@ -183,3 +183,32 @@ Googleで上記の英語クエリ、国内サービス指定、製品名検索�
   - `https://docs.zephyrproject.org/latest/boards/uiap/uiapduino_pro_micro_ch32v003/doc/index.html`（2026-12-05）：既掲載のnRF Connect SDK版Zephyrボード資料と同一内容の上流ミラーのため重複回避で除外。
 - 未確認範囲：実機でのビルド・書き込み・回路動作確認、YouTube動画の再生、XなどSNSの全投稿、全ショップの在庫・価格、一般検索エンジン全体の網羅性は未確認。
 - 更新後は83リソース、60候補、週次履歴9版。
+
+## 週次調査記録 — 2026-12-20
+
+- 最新の公開 `origin/main`（`30c8957`）、`README.md`、`CHANGELOG.md`、データ3種（83リソース・60候補・週次履歴9版）、`docs/discovery-backlog.yml`、および未マージPR全5件（#21, #18, #17, #13, #11）の差分を確認した。`AGENTS.md` は存在しない。
+- 同一週（2026-12-14〜2026-12-20 JST）の既存成果物・PRを照合した結果、PR #22（2026-12-15、`agy/weekly-2026-12-15`）は候補追加のみで週次推薦版（`data/weekly-picks.yml`）を含まず、PR #21（2026-12-13）は前週分かつ未マージであるため、今週（2026-12-20）の週次推薦版は未作成であることを確認した。未マージPR（#21, #18, #11）が提案中の項目は今回の新規追加および推薦から除外した。
+- UIAP公式のシリーズ一覧（`https://www.uiap.jp/uiapduino/`、最終更新 2026/02/20）、イベント一覧（`https://www.uiap.jp/event`、最終更新 2026/09/02）、CH32V003 V1.4公式資料（`https://www.uiap.jp/uiapduino/pro-micro/ch32v003/v1dot4`）、および `YuukiUmeta-UIAP` のGitHubリポジトリ一覧（最新プッシュ `UIAP-Devices` 2026-11-29）を再確認。製品ラインナップ（CH32V003 V1.4 GA / CH32V006 V1.1 Beta / Tiny CH32 Pad Lite V0.1 Alpha、CH32V002・8Mduino・IchigoJanai準備中）や今後のイベント予定に新たな変更は確認されなかった。
+- 検索範囲：GitHubリポジトリ検索（`UIAPduino` 更新順）、日本語・英語Web検索（`"UIAPduino" 2026年12月`、`"UIAPduino" after:2026-12-01`、`"UIAPduino" after:2026-12-13`、Qiita/Zenn/note/ProtoPedia/elchika/Hatena/YouTube/Reddit/Hackaday/Hackster/Shop指定、CH32V006・Tiny CH32 Pad検索）。検索結果は発見用にのみ用い、採用可否は一次情報本文・READMEを直接照合して判断した。
+- 新規追加した3件（GitHubリポジトリの `published_at` はREADME方針どおり `null`、記事・作品は記載公開日を採用。価格・在庫・個人連絡先は未収録）：
+  - `kenic-uiapduino-smart-lcdc`（`https://www.kenic.co.jp/uiapduino-smart-lcdc/`、2026-12-16公開）：有限会社ケニックシステムによる技術ブログ。UIAPduino Pro Micro CH32V003 V1.4とタッチパネル付きLCDコントローラIC（Smart LCDC STK430C-02）をRS-232Cトランシーバ（ST3232BDR）経由のUARTで接続し、`Serial.available()` が `-1` を返す挙動（ver.1.0.42）へのループ判定回避、RTS制御と座標再送設定、線形補間テーブル、全色ソフトウェアPWMによるFlash使用率約80%→56%削減、回路図・パターン図・BOM公開を確認。
+  - `jg1eic-uiapduino-neko-keyer`（`https://github.com/jg1eic/uiapduino-neko-keyer`、2026-10-10作成・10-12更新）：MITライセンス（`FLASH_EEP` はJA1AOQ氏許諾で同梱）。ブラウザWebHIDから入力文字を送り、2個のサーボでパドルを打つネコ型CWキーヤー。既掲載 `jg1eic-uiap-keyer-ds`（基板実装エレキー）とは別作品・別リポジトリであることを確認し、README（SHA-256 `843fc46143be3d525682e855d5178f3436d51da3bffa2b565aea37173ba779bc`）・`NekoKeyer/NekoKeyer.ino`・`index.html` を確認。
+  - `protopedia-neopixel-text-display`（`https://protopedia.net/prototype/8233`、2026-02-28公開）：CC BY 4+。8×8マトリクスNeoPixelと3Dプリント外装による文字表示装置。ProtoPedia本文とリンク先GitHubスケッチ（`shimodash/Myms-tech`）の8×8フォント・配線表を確認し、価格は収録せず。
+- 今週のWeekly Picks（`2026-12-20`、3件）選定と保存済み候補の再確認：
+  - `kenic-uiapduino-smart-lcdc`（新着・2026-12-16）：直近公開の技術密度が高い実装記録で、UART・Flash最適化の知見は他用途にも有用。
+  - `community-pio-ch32v-arduino-core-uiap-hid`（12/15追加候補、README SHA-256 `91ff2c5dc63ee7140d8f6b997978fe7c3d5baf6f4f296dcb15bf72069a439514` を再確認）：PlatformIOでのArduino HIDコア統合とボタンなし書き込み手順を提供する実用基盤。
+  - `tarosay-uiapduino-programs`（12/15追加候補、README SHA-256 `d1dd98a42ae6c2f1ec01bb0ac36b31618a743907321378990b3ccda63515ffaa` を再確認）：Chromebook対応のWebHID一括書き込みと暗号化配布を備え、教育・初心者の導入障壁を下げる。
+  - 12月6日版のSPI液晶（`kuktonian-uiapduino-wom12864j5`）・ch32fun Makefile（`stonedev-app-uiapduino-pro-micro-template`）および未マージPR（#21, #18, #11）の提案項目と重複せず、ハード実践（Japan/Article/Hardware）・開発ツール（Global/GitHub/Library）・教育配布（Japan/Education/Tool）の多様性を確保した。採用した2件は `data/candidates.yml` から除外し、過去推薦と既存IDを保持した。
+- 主な見送り・除外対象：
+  - `https://github.com/thomasleftwite/UIAPduinoScratch`（2026-12-18更新）：R15/R18の整備が進んでいるものの引き続きライセンス記載がなく（GitHub API `license: null`）、実験的な急速更新（SD試験のセクタ上書き注意を含む）であるため見送り。
+  - `https://fabscene.com/new/special/01club-vol3-event-report/`（2026-11-25）：UIAPduino言及部分は既掲載 `fabscene-tutti-controller-mark1` と同一製品（ツッチーコントローラーキット MARK I）の紹介と重なるため重複回避で見送り。
+  - `https://github.com/otitbridge/fnk0099-usb-otg`（2026-11-18）：ESP32-S3 USB Host検証リポジトリでUIAPduino内蔵SFCは試験対象の一つにとどまりライセンス記載がないため見送り。
+  - `https://github.com/gurimaruking/jihankichan`（2026-10-14）：UIAPduinoを販売するPC/Python製自販ロボットであり、UIAPduino自体の開発・実装資料ではないため見送り。
+  - `https://www.gejigeji.com/?page_id=1119`（2026-11-01）：既掲載 `jg1eic-uiap-keyer-ds` と同一作者・同一作品の解説ページのため重複回避で見送り。
+  - `https://elchika.com/article/9af19d24-6628-4378-807f-0b341d24c243/`（2026-05-01）・`https://rikoubou.hatenablog.com/entry/2026/03/02/124653`（2026-03-02）：既掲載のPlatformIO/Arduino Lチカ解説と主題が重なるため見送り。
+  - `https://hidapio.jp/uiap/uiap.html`：購入案内・価格表中心の教材紹介ページのため、今回はツール主体で教育利用しやすい `tarosay-uiapduino-programs` 等を優先し見送り。
+  - `https://github.com/8suzuran8/UIAPduino-Pro-Micro-CH32V003-V1.4-Morse-code-HelloWorld`・`Nakahara-takahiro/uiap_reflexes_game`・`hato810424/uiapduino-ch32v003-solo`：README未整備またはライセンス未記載のため見送り。
+- 未確認範囲と検証制約：
+  - 本VM環境のシェルは外部通信がGitHubに制限されており、`npm ci` が `registry.npmjs.org` へのDNS解決エラー（`EAI_AGAIN`）で失敗したため、`npm run validate` / `npm test` / `npm run build` / `npm run check:links` / `npm run test:browser` はローカルで直接完了できなかった。代替として `scripts/validate-data.mjs` と `tests/data.test.mjs` 相当の検証スクリプトおよび `git diff --check` を実施し、PR作成後のGitHub Actions（`Validate pull request`）で公式の `build` / `validate` / `test` / `test:browser` を確認する。
+  - 全掲載URLに対する一括HTTP応答確認（`check:links`）もVM外への通信制限によりローカル未実施。新規・採用URLについてはGitHub APIおよび検索経由のブラウザ取得で本文到達を確認済み。実機での書き込み・回路動作・YouTube動画再生・SNS全投稿・ショップ在庫は未確認。
+- 更新後は86リソース、60候補、週次履歴10版。
