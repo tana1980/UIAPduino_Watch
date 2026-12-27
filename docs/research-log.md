@@ -183,3 +183,33 @@ Googleで上記の英語クエリ、国内サービス指定、製品名検索�
   - `https://docs.zephyrproject.org/latest/boards/uiap/uiapduino_pro_micro_ch32v003/doc/index.html`（2026-12-05）：既掲載のnRF Connect SDK版Zephyrボード資料と同一内容の上流ミラーのため重複回避で除外。
 - 未確認範囲：実機でのビルド・書き込み・回路動作確認、YouTube動画の再生、XなどSNSの全投稿、全ショップの在庫・価格、一般検索エンジン全体の網羅性は未確認。
 - 更新後は83リソース、60候補、週次履歴9版。
+
+## 週次調査記録 — 2026-12-27
+
+- 最新の公開 `origin/main`（`30c8957`）、`README.md`、`CHANGELOG.md`、データ3種（83リソース・60候補・週次履歴9版）、`docs/discovery-backlog.yml`、および未マージPR全6件（#23, #21, #18, #17, #13, #11）の差分を確認した。`AGENTS.md` は存在しない。
+- 同一週（2026-12-21〜2026-12-27 JST）の既存成果物・PR・ブランチを照合した結果、PR #23（`agy/weekly-2026-12-20`、前週日曜 2026-12-20 作成）は前週分かつ未マージ、PR #22（2026-12-15）は候補追加のみであるため、今週（2026-12-27）の週次推薦版は未作成であることを確認した。未マージPR（#23, #21, #18, #11）が提案中の全項目および推薦候補（#23の `community-pio-ch32v-arduino-core-uiap-hid`・`tarosay-uiapduino-programs` 等）との重複・競合を回避した。
+- UIAP公式のシリーズ一覧（`https://www.uiap.jp/uiapduino/`、最終更新 2026/02/20）、イベント一覧（`https://www.uiap.jp/event`、最終更新 2026/09/02）、CH32V003 V1.4公式資料（`https://www.uiap.jp/uiapduino/pro-micro/ch32v003/v1dot4`）、CH32V006 V1.1公式資料（`https://www.uiap.jp/uiapduino/pro-micro/ch32v006/v1dot1`）、および `YuukiUmeta-UIAP` のGitHubリポジトリ一覧（最新UIAPduino関連プッシュ `UIAP-Devices` 2026-11-29）を再確認。製品構成（CH32V003 V1.4 GA / CH32V006 V1.1 Beta / Tiny CH32 Pad Lite V0.1 Alpha、CH32V002・8Mduino・IchigoJanai準備中）および今後のイベント予定に新たな変更は確認されなかった。
+- 検索範囲：GitHubリポジトリ検索（`UIAPduino` 更新順）・GitHub READMEコード検索、日本語・英語Web検索（`"UIAPduino" 2026年12月`、`"UIAPduino" after:2026-12-15`、`"UIAPduino" after:2026-12-20`、Qiita/Zenn/note/ProtoPedia/elchika/Hatena/Connpass/YouTube/Reddit/Hackaday/Hackster/Booth/X指定、CH32V006・Tiny CH32 Pad・ArduinoCore-CH32RV関連）。検索結果は発見用にのみ用い、採用可否は一次情報本文・READMEを直接照合して判断した。
+- 新規追加した3件（GitHubリポジトリの `published_at` はREADME方針どおり `null`、記事は記載公開日を採用。価格・在庫・個人連絡先は未収録）：
+  - `ch32-riscv-ug-arduinocore-ch32rv`（`https://github.com/ch32-riscv-ug/ArduinoCore-CH32RV`、2026-12-22 v0.37.0リリース・2026-12-27プッシュ、MITライセンス）：コミュニティ製CH32 RISC-V Arduinoコア。`boards.txt` に `UIAPDUINO_V003_V14` を専用ボードとして収録し、`bootloaders/uiapduino/` に `uiapduino-softreboot.bin`（`SerialSoftUSB` / DFU連携でRESETボタンなしUSB書き込みに対応）と `UIAPduinoProMicroBootloader` スケッチ・日本語解説を備えることを `README.md`（SHA-256 `22035c226a3d839e7d97c133ce9e754f749d0be88fa6ed963dd64a4ed89e3811`）・`README.ja.md`・`bootloaders/uiapduino/README.ja.md`（SHA-256 `7f8a0ca7ef4600e6cd2fb56729a7b86b5605484652ee8879d5f79c31c434cce2`）で確認。既掲載の公式コア・HID特化パッケージ・PR #23のPlatformIO対応とは別系統の開発基盤。
+  - `elchika-uiapduino-ntsc-video`（`https://elchika.com/article/b7053a2c-eefc-4644-8447-fdbf4b1879b4/`、2026-03-25公開、MITライセンス）：著者は `chrmlinux03`。UIAPduino（CH32V003）と1kΩ・470Ωの抵抗2本による簡易DAC、SPI＋DMAを組み合わせて240pのNTSCコンポジット映像信号を出力する技術記事。3値論理、水平同期・垂直同期、DMAバス競合対策（`while(DMA1_Channel3->CNTR > 0)`）とソースコード抜粋を本文確認。
+  - `elchika-uiapduino-printf-demo-terminal`（`https://elchika.com/article/13559e7a-8ecc-4511-98c0-5fb0a86d6acf/`、2026-03-17公開、MITライセンス）：著者は `chrmlinux03`。外付けUSBシリアル変換器なしでUSBケーブル1本から `printf` 出力を確認するため、公式 `rv003usb` の `demo_terminal`、WSL2 `usbipd`、`minichlink -kT`＋PythonでDMDATA経由のHIDパケットを読む手順を本文確認。
+- 今週のWeekly Picks（`2026-12-27`、3件）選定と保存済み候補の再確認：
+  - `ch32-riscv-ug-arduinocore-ch32rv`（新着・2026-12-27更新）：ボタンなし書き込みを可能にする `softreboot` ブートローダーやコンパクトなバイナリ出力など開発体験を大きく広げる新規基盤（`Global / GitHub / Library / Tool / Documentation`）。
+  - `elchika-uiapduino-ntsc-video`（新着発掘）：抵抗2本とSPI・DMAだけでNTSC映像を出す独自性の高い低レイヤ工作事例（`Japan / Article / Project / Hardware`）。
+  - `fabscene-tutti-controller-mark1`（12/15追加候補・PR #23未採用分、2026-12-27に本文再確認）：はんだ付けからオームの法則、半導体、ジョイスティック、折り紙3Dケースまで5段階で学ぶPCゲームコントローラー教材キット（`Japan / Article / News / Education / Hardware`）。価格・限定数量は非収録。
+  - 12月6日版・未マージPR（#23, #21, #18, #11）の提案項目と重複せず、開発基盤・低レイヤ制作・教育ニュースの3軸でバランスを確保した。採用した `fabscene-tutti-controller-mark1` は `data/candidates.yml` から除外し、過去推薦と既存IDを保持した。
+- 主な見送り・除外対象：
+  - `https://note.com/isaji_shinji/n/n086d0965e855` 〜 `n92b6099a6eef`（「UIAPduinoを自作 その１〜その５」、2026-12-19〜12-20）：有料設定（返金可）により外部から本文全体を取得できないため、スニペットのみでは登録せず見送り。
+  - `https://www.youtube.com/watch?v=XDEQ0KEjiNY`（「UIAPduinoで枕元照明〜１０００円でできるプログラミング教材」、2026-12-27、JA教育研究会）：本環境から動画再生による内容確認ができず、関連の `https://hidapio.jp/uiap/uiap.html` も教材販売カタログ・価格表中心のため見送り（PR #23でも同趣旨で見送り）。
+  - `https://www.ipc.shimane-u.ac.jp/weda/SetupDiary/2026/20261220/`（2026-12-20）：CH32V006用 `rv003usb` 更新に関する技術記録だが、実機確認はWeAct Studio基板で行われUIAPduino Pro Micro CH32V006への言及は比較考察にとどまるため、直接のUIAPduino制作記事とは区別し見送り。
+  - `https://note.com/greedyoldman/n/ndd0ac38ba32d`（2026-12-16）：Arduino Nano中心のU8g2lib記事であり、UIAPduinoはFlash容量不足（overflow）の比較確認のみのため除外。
+  - `https://github.com/vestige/nasunozaki_uiap`（2026-12-26更新）・`https://github.com/thomasleftwite/UIAPduinoScratch`（2026-12-21更新）・`https://github.com/x-yas0107/Gemini_AI`（2026-12-26更新）：いずれもライセンス未記載（`license: null`）であり、`nasunozaki_uiap` は独自erase経路の停止注記が残るため見送り。
+  - `https://protopedia.net/prototype/8539`（PROJECT TRIMANX、2026-06-11）：開発中構想でありUIAPduino側の具体的な実装・回路資料が公開されていないため見送り。
+  - `https://speakerdeck.com/tsutsui/osc2026kagawa`（2026-04-18）：既掲載 `tsutsui-uiap-psgplayer`・`tsutsui-uiap-adafruit-sharp-lcd` と同一制作物の発表スライドのため重複回避で見送り。
+  - `https://elchika.com/article/de549316-970d-47f3-aaa8-ba6f9c9d33a9/`・`f3e0d77a-99cc-4fe1-bc75-4a2f9bf3bbec/`・`a3b21bd2-e779-4e27-83f2-5afa9436f212/`・`https://pclive.mobi/2026/09/11/...`：既掲載のOLEDページバッファ、Mac導入、スイッチ入門との主題重複または具体実装不足のため見送り。
+  - `https://github.com/open-ep/arduino-user-space-examples`：未マージPR #11のOpen-EP電子ペーパー事例との整理待ちのため引き続き見送り。
+- 未確認範囲と検証制約：
+  - 本VM環境のシェルは外部通信がGitHub API等に制限されており、`npm ci` が `registry.npmjs.org` へのDNS解決エラーで停止したため、ローカルでは `npm ci`・`npm run build`・`npm run check:links`・`npm run test:browser` を完了できなかった。代替として既存導入済み `js-yaml` を用いた `scripts/validate-data.mjs` / `tests/data.test.mjs` 相当のスクリプト検証と `git diff --check` を実施し、PR作成後に自動実行される GitHub Actions（`Validate pull request`）で公式 `npm ci` / `build` / `validate` / `test` / `test:browser` を確認する。
+  - 実機での書き込み・回路動作・映像出力・YouTube動画再生・X投稿検索の網羅性・全ショップ在庫・一般検索網羅性は未確認。
+- 更新後は86リソース、60候補、週次履歴10版。

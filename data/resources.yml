@@ -2101,7 +2101,7 @@
     - UIAPduino Pro Micro CH32V003
   published_at: 2026-11-05
   discovered_at: 2026-12-15
-  last_checked_at: 2026-12-15
+  last_checked_at: 2026-12-27
   summary_ja: UIAPduino Pro Micro CH32V003 V1.4を採用したTUTTI INDUSTRIESの電子工作キット「ツッチーコントローラーキットMARKⅠ」を紹介するニュース記事。はんだ付け練習からオームの法則、トランジスタ、ジョイスティック、折り紙構造の3Dプリントケースまで5段階で学ぶ教育向け構成を解説しています。
   tags:
     - News
@@ -2112,4 +2112,87 @@
   status: active
   verification:
     checked_url: https://fabscene.com/new/news/tutti-industries-tutchi-controller-kit-mark1-soldering-pc-game-controller/
-    note: 2026-12-15に公開記事本文と製品公式ページを確認。UIAPduino Pro Micro CH32V003 V1.4の採用、5段階の学習構成、対象年齢や必要工具の記述を確認。価格・限定数量は収録していません。
+    note: 2026-12-15初回確認、2026-12-27に公開記事本文を再確認。UIAPduino Pro Micro CH32V003 V1.4の採用、5段階の学習構成、対象年齢や必要工具の記述を確認。価格・限定数量は収録していません。
+- id: ch32-riscv-ug-arduinocore-ch32rv
+  title: ArduinoCore-CH32RV（UIAPduino V1.4対応・softrebootブートローダー同梱）
+  url: https://github.com/ch32-riscv-ug/ArduinoCore-CH32RV
+  source: GitHub
+  author: ch32-riscv-ug
+  region: Global
+  language: en
+  categories:
+    - GitHub
+    - Library
+    - Tool
+    - Documentation
+  products:
+    - UIAPduino Pro Micro CH32V003
+  published_at: null
+  discovered_at: 2026-12-27
+  last_checked_at: 2026-12-27
+  summary_ja: Clang/lldと独自ch32rvツールを使うコミュニティ製CH32 RISC-V Arduinoコア。UIAPduino Pro Micro CH32V003 V1.4を専用ボードとして定義し、SerialSoftUSBやDFU連携でRESETボタン操作なしにUSB書き込みできるsoftrebootブートローダーと日本語・英語ドキュメントを備えます。
+  tags:
+    - Arduino
+    - Bootloader
+    - USB
+    - RISC-V
+  official: false
+  status: active
+  verification:
+    checked_url: https://github.com/ch32-riscv-ug/ArduinoCore-CH32RV
+    note: 2026-12-27に公開README.md・README.ja.md・boards.txt・bootloaders/uiapduino/README.ja.md・UIAPduinoProMicroBootloaderを確認（MITライセンス）。実機での書き込み追試は行っていません。SHA-256は取得したREADME.md。
+    content_sha256: 22035c226a3d839e7d97c133ce9e754f749d0be88fa6ed963dd64a4ed89e3811
+- id: elchika-uiapduino-ntsc-video
+  title: UIAPduinoでNTSCコンポジットVIDEO信号を出力（抵抗DAC＋SPI・DMA）
+  url: https://elchika.com/article/b7053a2c-eefc-4644-8447-fdbf4b1879b4/
+  source: elchika
+  author: chrmlinux03
+  region: Japan
+  language: ja
+  categories:
+    - Article
+    - Project
+    - Hardware
+  products:
+    - UIAPduino Pro Micro CH32V003
+  published_at: 2026-03-25
+  discovered_at: 2026-12-27
+  last_checked_at: 2026-12-27
+  summary_ja: UIAPduino（CH32V003）と抵抗2本（1kΩ・470Ω）の簡易DAC、SPI・DMAを用いて240pのNTSCコンポジット映像信号を生成する記事。3値論理（0V/0.3V/1.0V）、クロック単位の同期タイミング、DMAバス競合対策と抜粋コード（MITライセンス）を解説しています。
+  tags:
+    - NTSC
+    - SPI
+    - DMA
+    - ハードウェア
+  official: false
+  status: active
+  verification:
+    checked_url: https://elchika.com/article/b7053a2c-eefc-4644-8447-fdbf4b1879b4/
+    note: 2026-12-27に公開記事本文を確認。3値抵抗DAC、水平・垂直同期処理、DMA待ち対策、MITライセンス表記を確認。実機での映像出力追試は行っていません。
+- id: elchika-uiapduino-printf-demo-terminal
+  title: UIAPduinoで追加ハード不要のprintf出力（rv003usb demo_terminal）
+  url: https://elchika.com/article/13559e7a-8ecc-4511-98c0-5fb0a86d6acf/
+  source: elchika
+  author: chrmlinux03
+  region: Japan
+  language: ja
+  categories:
+    - Article
+    - Tutorial
+    - Tool
+  products:
+    - UIAPduino Pro Micro CH32V003
+  published_at: 2026-03-17
+  discovered_at: 2026-12-27
+  last_checked_at: 2026-12-27
+  summary_ja: 外付けUSBシリアル変換器を使わず、USBケーブル1本でUIAPduinoのprintfデバッグ出力をPC側Pythonで受信する手順。公式rv003usbのdemo_terminalをビルド・書き込みし、WSL2とminichlink -kTでDMDATAレジスタ経由のHIDパケットを読む構成を解説しています。
+  tags:
+    - rv003usb
+    - printf
+    - デバッグ
+    - WSL2
+  official: false
+  status: active
+  verification:
+    checked_url: https://elchika.com/article/13559e7a-8ecc-4511-98c0-5fb0a86d6acf/
+    note: 2026-12-27に公開記事本文を確認。WSL2でのビルド、minichlink -kTとPythonによる出力受信手順、MITライセンス表記を確認。実機追試は行っていません。

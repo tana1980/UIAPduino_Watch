@@ -12,6 +12,12 @@
 
 # Changelog
 
+## Weekly update — 2026-12-27
+
+- UIAPduino Pro Micro CH32V003 V1.4対応・`softreboot`ブートローダー同梱のコミュニティArduinoコア`ArduinoCore-CH32RV`、抵抗2本＋SPI・DMAによるNTSCコンポジットVIDEO信号出力記事、追加ハード不要の`demo_terminal` `printf`デバッグ手順記事の3件を本文確認のうえ追加。
+- Weekly Picks（2026-12-27）に、`ArduinoCore-CH32RV`、NTSCビデオ信号出力記事、12/15登録候補から再確認した5段階学習型ゲームコントローラーキット紹介記事の3件を選定し、採用済みIDを候補一覧から除外。
+- 同一週（2026-12-21〜12-27 JST）および未マージPR（#23, #21, #18, #17, #13, #11）との重複・競合を回避。
+
 ## Weekly update — 2026-12-15
 
 - PlatformIO（`platform-ch32v`）向けUIAPduino HID Arduinoコア、Chromebook対応のWebHIDプログラム集、UIAPduino採用の教育用コントローラーキット紹介記事の3件を本文確認のうえ正本と候補一覧に追加。
