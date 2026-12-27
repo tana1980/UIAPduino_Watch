@@ -176,6 +176,6 @@
 - resource_id: tarosay-uiapduino-programs
   added_at: 2026-12-15
   reason_ja: Chromebookを含むブラウザからArduino IDE不要でWebHID書き込みできる実用ツール・プログラム集。教育現場向けの新規候補として次期Weekly Picksで比較する。
-- resource_id: fabscene-tutti-controller-mark1
-  added_at: 2026-12-15
-  reason_ja: UIAPduino Pro Micro CH32V003 V1.4を採用した5段階学習型コントローラーキットのニュース記事。教育・ハードウェア応用事例として次期Weekly Picksで比較する。
+- resource_id: elchika-uiapduino-printf-demo-terminal
+  added_at: 2026-12-27
+  reason_ja: 外付けシリアル変換器なしでUSBケーブル1本からprintf出力を確認できる実践手順（MIT）。開発・デバッグ手法の候補として次期Weekly Picksで比較する。

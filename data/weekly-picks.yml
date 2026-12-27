@@ -59,3 +59,10 @@
   resource_ids:
     - kuktonian-uiapduino-wom12864j5
     - stonedev-app-uiapduino-pro-micro-template
+- date: 2026-12-27
+  kind: weekly
+  intro_ja: ボタン操作なしでUSB書き込みできるsoftrebootブートローダー対応のArduinoコア、抵抗2本とDMAでNTSC映像を出す低レイヤ工作、はんだ付けから学べるゲームコントローラー教材キットの3件を選びました。
+  resource_ids:
+    - ch32-riscv-ug-arduinocore-ch32rv
+    - elchika-uiapduino-ntsc-video
+    - fabscene-tutti-controller-mark1
